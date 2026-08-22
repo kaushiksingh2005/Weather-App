@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather-APP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="search-box">
+                <input type="text" placeholder="Enter your location" class="input-box">
+                <button id="searchbtn"><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+        </div>
+        <div class="location-not-found">
+            <h1>Sorry, Location not found!!!</h1>
+            <img src="/Image/error-404.png" alt="404 - ERROR!!">
+        </div>
+        <div class="weather-body">
+            <img src="/Image/cloudy.png" alt="Weather Image" class="weather-img">
+        </div>
+
+        <div class="weather-box">
+            <p class="temperature">0 <sup>°C</sup></p>
+            <p class="description">Light Rain</p>
+        </div>
+        <div class="weather-details">
+            <img src="/Image/humidity.png" width="20px" height="20px" alt="Humidity Icon">
+            <div class="text">
+                <span class="humidity">0%</span>
+                <p>Humidity</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="https://kit.fontawesome.com/da413ce09c.js" crossorigin="anonymous"></script>
+</body>
+
+</html>
